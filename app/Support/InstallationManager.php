@@ -400,8 +400,16 @@ class InstallationManager
             return false;
         }
         $stat = @stat($path);
+        if ($stat === false) {
+            return false;
+        }
 
-        return $stat !== false && ($stat['mode'] & 0777) === 0600
+        // Windows NTFS does not support POSIX 0600 mode bits; PHP's chmod(..., 0600) maps to 0666.
+        if (PHP_OS_FAMILY === 'Windows') {
+            return is_readable($path);
+        }
+
+        return ($stat['mode'] & 0777) === 0600
             && (! function_exists('posix_geteuid') || $stat['uid'] === posix_geteuid());
     }
 

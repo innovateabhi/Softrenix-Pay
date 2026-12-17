@@ -1,6 +1,6 @@
-# UPI Gateway SaaS
+# Softrenix Pay — UPI Payment Gateway SaaS
 
-A self-hosted UPI gateway for platforms that sell payment tools to Indian merchants. Customers pay into the merchant’s configured account. Merchants pay their platform subscription into the administrator’s designated receiving account.
+A self-hosted UPI payment gateway SaaS platform customized for **Softrenix Technologies** (maintained by **Abhinandan Roy**), built on the MIT-licensed open-source foundation [`mynkdev-21/UPI-Gateway-saas`](https://github.com/mynkdev-21/UPI-Gateway-saas). Customers pay into the merchant’s configured account; merchants pay their platform subscription into the administrator’s designated receiving account.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 12"/>
@@ -537,44 +537,20 @@ See the [license text](LICENSE) for details.
 
 ---
 
-## <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Contact & Connect
+## Local Windows Setup & Scripts
 
-Have a question, collaboration idea, business inquiry, or technical discussion? Feel free to get in touch.
-
-<p align="center">
-  <a href="mailto:mayanksingh3132@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/mynk-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://t.me/mayankdeveloper">
-    <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-  </a>
-  <a href="https://github.com/mynkdev-21">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-### <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Professional Links
-
-| Platform | Details |
-|---|---|
-| <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Email | mayanksingh3132@gmail.com |
-| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [mayankdeveloper.site](https://mayankdeveloper.site) |
-| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [linkedin.com/in/mynk-dev](https://linkedin.com/in/mynk-dev) |
-| <img src="docs/icons/building.svg" width="18" height="18" alt=""/> Company | [amtechinfo.online](https://amtechinfo.online) |
-| <img src="docs/icons/plane.svg" width="18" height="18" alt=""/> Telegram | [@mayankdeveloper](https://t.me/mayankdeveloper) |
-| <img src="docs/icons/github.svg" width="18" height="18" alt=""/> GitHub | [@mynkdev-21](https://github.com/mynkdev-21) |
+See [`LOCAL_SETUP.md`](LOCAL_SETUP.md) for the complete local Windows 11 + MariaDB/MySQL Sandbox setup, API examples, and troubleshooting. Use [`START_GATEWAY.ps1`](START_GATEWAY.ps1) and [`STOP_GATEWAY.ps1`](STOP_GATEWAY.ps1) to manage the local server, queue worker, and scheduler.
 
 ---
 
 <p align="center">
-  <b>Have an idea? Let's build something great together.</b>
+  <b>Softrenix Pay · Softrenix Technologies</b>
   <br/>
-  <sub>Mayank Singh · Full Stack Developer · Founder @ AmTech INFO</sub>
+  <sub>Maintained by Abhinandan Roy · Repository: <a href="https://github.com/innovateabhi/Softrenix-Pay">innovateabhi/Softrenix-Pay</a></sub>
+  <br/>
+  <sub>Upstream open-source foundation by Mayank Singh (<a href="https://github.com/mynkdev-21/UPI-Gateway-saas">mynkdev-21/UPI-Gateway-saas</a>, MIT License)</sub>
 </p>
 
 <p align="center">
-  <b>Built with <img src="docs/icons/heart.svg" width="18" height="18" alt=""/> for Indian merchants.</b>
+  <b>Built with <img src="docs/icons/heart.svg" width="18" height="18" alt=""/> for Indian merchants by Abhinandan Roy.</b>
 </p>

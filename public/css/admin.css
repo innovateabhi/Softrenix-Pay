@@ -1,28 +1,37 @@
 /* Loaded only in the signed-in admin workspace. */
 .admin-shell {
-    --ink: #182337;
-    --muted: #53647a;
-    --line: #dce3ec;
-    --accent: #4643bd;
+    --ink: #18181b;
+    --muted: #52525b;
+    --line: #e4e4e7;
+    --accent: #b45309;
     --panel-pad: clamp(16px, 2.1vw, 28px);
     min-height: 100vh;
     color: var(--ink);
-    background: #f4f6fa;
+    background: #fafaf9;
 }
-.admin-shell #sidebar { background: #152138; color: #f5f8ff; border: 0; }
-.admin-shell .workspace-brand { min-height: 72px; border-color: #33405a; }
+.admin-shell #sidebar { background: #09090b; color: #fafafa; border-right: 1px solid #27272a; }
+.admin-shell .workspace-brand { min-height: 72px; border-color: #27272a; }
 .admin-shell .workspace-brand .text-slate-900,
-.admin-shell .workspace-profile .text-slate-900 { color: #f6f8ff; }
-.admin-shell .workspace-profile { border-color: #33405a; }
-.admin-shell .workspace-profile .text-slate-500 { color: #b4c0d3; }
-.admin-shell #sidebar .workspace-nav-label { color: #a7b5cf; letter-spacing: .11em; font-size: 10px; }
-.admin-shell #sidebar nav a { color: #d0d9ea; border-radius: 7px; min-height: 37px; }
-.admin-shell #sidebar nav a svg { color: #a2b3d0; width: 17px; height: 17px; }
-.admin-shell #sidebar nav a:hover { background: #21324f; color: white; }
-.admin-shell #sidebar nav [aria-current="page"] { background: #343c6c; color: white; box-shadow: inset 3px 0 #a9acff; }
-.admin-shell #sidebar nav [aria-current="page"] svg { color: #c5c7ff; }
-.admin-shell #sidebar > div > .btn-primary { background: #394b6d; color: white; }
-.admin-shell #sidebar > div > .btn-primary:hover { background: #495e85; }
+.admin-shell .workspace-brand .text-zinc-900,
+.admin-shell .workspace-profile .text-slate-900 { color: #fafafa; }
+.admin-shell .workspace-profile { border-color: #27272a; }
+.admin-shell .workspace-profile .text-slate-500 { color: #a1a1aa; }
+.admin-shell #sidebar .workspace-nav-label { color: #71717a; letter-spacing: .11em; font-size: 10px; }
+.admin-shell #sidebar nav a { color: #d4d4d8; border-radius: 7px; min-height: 37px; }
+.admin-shell #sidebar nav a svg { color: #a1a1aa; width: 17px; height: 17px; }
+.admin-shell #sidebar nav a:hover { background: #18181b; color: white; }
+.admin-shell #sidebar nav [aria-current="page"] { background: #27272a; color: #fef3c7; box-shadow: inset 3px 0 #fbbf24; }
+.admin-shell #sidebar nav [aria-current="page"] svg { color: #fbbf24; }
+.admin-shell #sidebar > div > .btn-primary { background: #b45309; color: white; }
+.admin-shell #sidebar > div > .btn-primary:hover { background: #92400e; }
+.admin-shell #sidebar nav {
+    scrollbar-width: thin;
+    scrollbar-color: #3f3f46 #09090b;
+}
+.admin-shell #sidebar nav::-webkit-scrollbar { width: 6px; }
+.admin-shell #sidebar nav::-webkit-scrollbar-track { background: #09090b; }
+.admin-shell #sidebar nav::-webkit-scrollbar-thumb { background: #27272a; border-radius: 9999px; }
+.admin-shell #sidebar nav::-webkit-scrollbar-thumb:hover { background: #b45309; }
 .workspace-bar {
     height: 64px; display: flex; align-items: center; justify-content: space-between;
     padding-inline: clamp(20px, 3.5vw, 56px); background: white; border-bottom: 1px solid var(--line);
@@ -46,13 +55,13 @@
 .admin-shell .card-header { border-color: var(--line); padding: 16px var(--panel-pad); }
 .admin-shell .card-title, .section-caption h2, .section-caption h4 { font-weight: 650; font-size: 15px; letter-spacing: -.02em; }
 .admin-shell .btn { border-radius: 8px; }
-.admin-shell .btn-primary { background: var(--accent); box-shadow: 0 1px 2px rgb(29 26 94 / 20%); }
-.admin-shell .btn-primary:hover { background: #39369f; }
-.admin-shell .btn-secondary { background: white; color: #34435b; box-shadow: inset 0 0 0 1px #ccd5e2, 0 1px 2px rgb(28 41 63 / 5%); }
-.admin-shell .btn-secondary:hover { background: #f2f5fa; }
-.admin-shell :is(a, button, summary):focus-visible { outline: 3px solid #8983ec; outline-offset: 2px; }
-.admin-shell .input { min-width: 0; border-radius: 7px; box-shadow: inset 0 0 0 1px #c8d2df; }
-.admin-shell .input:focus { box-shadow: inset 0 0 0 2px #645fcc, 0 0 0 3px #eeedff; }
+.admin-shell .btn-primary { background: var(--accent); box-shadow: 0 1px 2px rgb(24 24 27 / 20%); }
+.admin-shell .btn-primary:hover { background: #92400e; }
+.admin-shell .btn-secondary { background: white; color: #27272a; box-shadow: inset 0 0 0 1px #d4d4d8, 0 1px 2px rgb(24 24 27 / 5%); }
+.admin-shell .btn-secondary:hover { background: #f4f4f5; }
+.admin-shell :is(a, button, summary):focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.admin-shell .input { min-width: 0; border-radius: 7px; box-shadow: inset 0 0 0 1px #d4d4d8; }
+.admin-shell .input:focus { box-shadow: inset 0 0 0 2px #d97706, 0 0 0 3px #fef3c7; }
 .admin-shell textarea.input { resize: vertical; }
 .admin-shell .th { color: #526178; background: #f7f9fc; font-size: 10.5px; letter-spacing: .06em; }
 .admin-shell :is(.th,.td) { border-bottom: 1px solid #e8edf3; }
@@ -63,10 +72,10 @@
 .count-pill { display: inline-grid; place-items: center; min-width: 23px; height: 22px; padding-inline: 5px; color: #526178; background: #e7ecf3; border-radius: 6px; font-size: 12px; font-weight: 650; }
 .catalog-card { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); overflow: hidden; }
 .plan-summary, .plan-access { min-width: 0; padding: var(--panel-pad); }
-.plan-summary { background: #f1f0fc; border-right: 1px solid #e0dff1; display: flex; flex-direction: column; }
+.plan-summary { background: #fffbeb; border-right: 1px solid #fde68a; display: flex; flex-direction: column; }
 .plan-topline, .catalog-footer { display: flex; gap: 12px; justify-content: space-between; align-items: center; }
-.plan-icon { display: inline-grid; place-items: center; width: 38px; height: 38px; color: white; background: #504aaa; border-radius: 10px; }
-.plan-summary h3 { color: #222245; font-size: clamp(23px, 2vw, 30px); font-weight: 700; line-height: 1.2; letter-spacing: -.04em; margin: 18px 0 3px; overflow-wrap: anywhere; }
+.plan-icon { display: inline-grid; place-items: center; width: 38px; height: 38px; color: #fbbf24; background: #18181b; border-radius: 10px; }
+.plan-summary h3 { color: #18181b; font-size: clamp(23px, 2vw, 30px); font-weight: 700; line-height: 1.2; letter-spacing: -.04em; margin: 18px 0 3px; overflow-wrap: anywhere; }
 .plan-description { color: #585974; font-size: 14px; overflow-wrap: anywhere; }
 .plan-prices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: auto; padding-top: 24px; }
 .plan-prices dt, .limit-grid dt, .facts dt, .metric dt { font-size: 12px; color: var(--muted); }

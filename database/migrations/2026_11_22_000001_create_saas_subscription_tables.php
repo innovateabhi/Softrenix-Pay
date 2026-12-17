@@ -70,8 +70,8 @@ return new class extends Migration
             $t->id();
             $t->foreignId('merchant_user_id')->constrained('users')->restrictOnDelete();
             $t->string('feature_key');
-            $t->timestamp('period_start');
-            $t->timestamp('period_end');
+            $t->dateTime('period_start');
+            $t->dateTime('period_end');
             $t->unsignedBigInteger('used')->default(0);
             $t->timestamps();
             $t->unique(['merchant_user_id', 'feature_key', 'period_start'], 'usage_period_unique');

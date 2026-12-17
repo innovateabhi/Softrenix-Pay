@@ -42,6 +42,8 @@
 /storage/installer-setup-password
 /storage/installer-setup-lock
 /storage/installer-in-progress
+/storage/framework/verification-node-installation-id
+/storage/logs/gateway-pids.json
 
 # ── Database ──────────────────────────────────────────────────────────────────
 /database/*.sqlite

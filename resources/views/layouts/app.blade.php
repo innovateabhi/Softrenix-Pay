@@ -44,7 +44,7 @@
 @endphp
 @if ($user->isAdmin())
     @push('head')
-        <link rel="stylesheet" href="{{ asset('css/admin.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/admin.css') }}?v=3">
     @endpush
 @endif
 <div @class(['min-h-full', 'admin-shell' => $user->isAdmin()])>
